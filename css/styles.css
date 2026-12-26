@@ -49,7 +49,7 @@
   }
   .hero .lede{
     font-family:var(--serif);font-size:clamp(18px,2.3vw,23px);line-height:1.5;color:var(--ink);
-    font-weight:400;max-width:26ch;margin-bottom:26px;
+    font-weight:400;margin-bottom:26px;
   }
   .hero .lede em{font-style:italic;color:var(--accent)}
   .hero p.body{max-width:62ch;margin-bottom:16px;color:var(--ink-2)}
